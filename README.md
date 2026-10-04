@@ -91,10 +91,18 @@ before `t` as context, including late-2022 context for the first 2023 targets;
 evaluation targets are never used for training. Task-specific runners document
 their context-window and masking settings in code and output metadata.
 
-This split describes downstream benchmark fitting and evaluation. It does not
-retroactively change the construction history of released target products;
-product-specific construction years are documented in the Hugging Face dataset
-card and provenance records.
+This split describes downstream benchmark fitting and evaluation. The same
+frozen-fitting rule also governs construction of the released target products:
+
+- **RF-TsHARP.** RF-TsHARP and the associated downscaling/imputation components
+  are fitted only on 2015–2022 data and frozen for 2023–2025.
+- **AirT residual reconstruction.** The benchmark-generation model is fitted
+  only on 2015–2022 German HOSTRADA–ERA5 residuals and frozen for 2023–2025.
+  No 2023–2025 HOSTRADA observations are used for model fitting.
+
+No 2023–2025 observations are used to fit any benchmark-generation component;
+product-specific construction details are documented in the Hugging Face
+dataset card and provenance records.
 
 ## License
 
