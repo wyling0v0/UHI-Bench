@@ -1,0 +1,17 @@
+city,airt_provenance,temporal_r,spatial_r,best_lag_r,airt_to_lst_gain_pct,lst_to_airt_gain_pct,basis
+berlin,hostrada_based,0.32,0.5,0.42,4.4,-8.5,Figure4_printed_annotations
+cologne,hostrada_based,0.15,0.51,0.26,3.4,-3.7,Figure4_printed_annotations
+dortmund,hostrada_based,0.03,0.38,0.24,0.4,-3.2,Figure4_printed_annotations
+dusseldorf,hostrada_based,0,0.54,0.15,0.1,-0.8,Figure4_printed_annotations
+frankfurt,hostrada_based,0.29,0.39,0.34,0.7,-8.8,Figure4_printed_annotations
+hamburg,hostrada_based,0.01,0.03,-0.05,0,-10.2,Figure4_printed_annotations
+munich,hostrada_based,0.14,0.34,-0.17,-2,-12.7,Figure4_printed_annotations
+stuttgart,hostrada_based,-0.08,0.38,0.2,0.4,-11.1,Figure4_printed_annotations
+bucharest,model_derived,0.21,0.19,0.23,6.6,3.1,Figure4_printed_annotations
+buenos_aires,model_derived,-0.05,0.58,-0.3,14.8,14.3,Figure4_printed_annotations
+cairo,model_derived,-0.19,-0.16,0.39,2,5.7,Figure4_printed_annotations
+johannesburg,model_derived,-0.21,-0.1,-0.24,3.4,8.5,Figure4_printed_annotations
+lagos,model_derived,0.03,0.59,-0.21,19.9,22.9,Figure4_printed_annotations
+riyadh,model_derived,0.07,-0.31,0.42,9.7,0.4,Figure4_printed_annotations
+sao_paulo,model_derived,-0.19,0.61,-0.34,32.1,17.9,Figure4_printed_annotations
+warsaw,model_derived,0.22,0.34,0.25,11.7,2.9,Figure4_printed_annotations

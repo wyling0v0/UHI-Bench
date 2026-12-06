@@ -1,0 +1,11 @@
+airt_provenance,metric,city_macro_mean,n_cities,basis
+hostrada_based,temporal_r,0.1075,8,mean_of_rounded_Figure4_annotations
+hostrada_based,spatial_r,0.38375000000000004,8,mean_of_rounded_Figure4_annotations
+hostrada_based,best_lag_r,0.17375,8,mean_of_rounded_Figure4_annotations
+hostrada_based,airt_to_lst_gain_pct,0.925,8,mean_of_rounded_Figure4_annotations
+hostrada_based,lst_to_airt_gain_pct,-7.375,8,mean_of_rounded_Figure4_annotations
+model_derived,temporal_r,-0.01375,8,mean_of_rounded_Figure4_annotations
+model_derived,spatial_r,0.2175,8,mean_of_rounded_Figure4_annotations
+model_derived,best_lag_r,0.025,8,mean_of_rounded_Figure4_annotations
+model_derived,airt_to_lst_gain_pct,12.525,8,mean_of_rounded_Figure4_annotations
+model_derived,lst_to_airt_gain_pct,9.4625,8,mean_of_rounded_Figure4_annotations

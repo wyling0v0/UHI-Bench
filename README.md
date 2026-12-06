@@ -1,11 +1,37 @@
 # UHI-Bench
 
-Public benchmark code for **UHI-Bench: Benchmarking Urban Heat Island Modeling
-Across Data Sources, Cities, and Climate Regimes**.
+Public benchmark code for **UHI-Bench: Benchmarking Dual-Source Urban Heat
+Island Modeling Across Cities in Diverse Climate Regimes** (KDD 2027, Datasets
+and Benchmarks Track; DOI [10.1145/3862868.3871537](https://doi.org/10.1145/3862868.3871537)).
 
 This repository contains experiment runners, common data loaders, and baseline
 implementations. The benchmark dataset is distributed separately on Hugging Face:
 <https://huggingface.co/datasets/WyLing0v0/uhi-bench>.
+
+## Supplementary Material
+
+The proceedings version of the paper is limited to 12 pages. All material that
+does not fit is provided here and is cited in the paper with an `S` prefix
+(e.g., Supplementary Table S15):
+
+- `supplementary/UHI-Bench_supplementary.pdf`: transfer diagnostics, full
+  dataset summary, related UHI modeling methods, data construction details
+  (LST downscaling, AirT-UHI construction, feature definitions), complete
+  evaluation setup and results, and the camera-ready analyses (AirT-UHI
+  provenance separation, independent station validation, ERA5-UHI attribution
+  sensitivity, expanded 16-city transfer, leakage-control protocol).
+- `results/CITY_PROVENANCE.csv`: city group and AirT-UHI provenance
+  (H = HOSTRADA-based, M = model-derived) for all 22 cities.
+- `results/airt_provenance/`: provenance-grouped summaries of the published
+  results and Task 1 city-cluster bootstrap intervals.
+- `results/task3b_transfer16/`: directed LST-UHI transfer over all 16 core
+  cities (240 pairs per horizon) for XGBoost and ChronosAdapter.
+
+AirT-UHI target provenance: Berlin, Munich, Hamburg, Cologne, Dortmund,
+Düsseldorf, Frankfurt, and Stuttgart are HOSTRADA-based (H); Cairo, Lagos,
+Johannesburg, Riyadh, Bucharest, Warsaw, Buenos Aires, and São Paulo are
+model-derived (M). Results for M cities measure performance against
+reconstructed AirT-UHI fields rather than independent observations.
 
 ## Repository Layout
 

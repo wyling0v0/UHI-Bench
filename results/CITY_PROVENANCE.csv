@@ -1,0 +1,23 @@
+city,city_group,airt_uhi_provenance,airt_uhi_source,airt_uhi_folder,lst_uhi_folder,period,core_tasks,notes
+berlin,dual_source,H,DWD HOSTRADA gridded 2 m air-temperature reference product,hostrada_uhi/berlin,lstuhi_1km_hourly/berlin,2015-2025,yes,gridded reference product; not raw station measurements
+munich,dual_source,H,DWD HOSTRADA gridded 2 m air-temperature reference product,hostrada_uhi/munich,lstuhi_1km_hourly/munich,2015-2025,yes,gridded reference product; not raw station measurements
+hamburg,dual_source,H,DWD HOSTRADA gridded 2 m air-temperature reference product,hostrada_uhi/hamburg,lstuhi_1km_hourly/hamburg,2015-2025,yes,gridded reference product; not raw station measurements
+cologne,dual_source,H,DWD HOSTRADA gridded 2 m air-temperature reference product,hostrada_uhi/cologne,lstuhi_1km_hourly/cologne,2015-2025,yes,gridded reference product; not raw station measurements
+dortmund,dual_source,H,DWD HOSTRADA gridded 2 m air-temperature reference product,hostrada_uhi/dortmund,lstuhi_1km_hourly/dortmund,2015-2025,yes,gridded reference product; not raw station measurements
+dusseldorf,dual_source,H,DWD HOSTRADA gridded 2 m air-temperature reference product,hostrada_uhi/dusseldorf,lstuhi_1km_hourly/dusseldorf,2015-2025,yes,gridded reference product; not raw station measurements
+frankfurt,dual_source,H,DWD HOSTRADA gridded 2 m air-temperature reference product,hostrada_uhi/frankfurt,lstuhi_1km_hourly/frankfurt,2015-2025,yes,gridded reference product; not raw station measurements
+stuttgart,dual_source,H,DWD HOSTRADA gridded 2 m air-temperature reference product,hostrada_uhi/stuttgart,lstuhi_1km_hourly/stuttgart,2015-2025,yes,gridded reference product; not raw station measurements
+cairo,dual_source,M,ERA5 AirT-UHI + residual correction model trained on German HOSTRADA-ERA5 residuals,atuhi_ood_1km_hourly/cairo,lstuhi_1km_hourly/cairo,2015-2025,yes,model-derived; not independent observations in the target city
+lagos,dual_source,M,ERA5 AirT-UHI + residual correction model trained on German HOSTRADA-ERA5 residuals,atuhi_ood_1km_hourly/lagos,lstuhi_1km_hourly/lagos,2015-2025,yes,model-derived; not independent observations in the target city
+johannesburg,dual_source,M,ERA5 AirT-UHI + residual correction model trained on German HOSTRADA-ERA5 residuals,atuhi_ood_1km_hourly/johannesburg,lstuhi_1km_hourly/johannesburg,2015-2025,yes,model-derived; not independent observations in the target city
+riyadh,dual_source,M,ERA5 AirT-UHI + residual correction model trained on German HOSTRADA-ERA5 residuals,atuhi_ood_1km_hourly/riyadh,lstuhi_1km_hourly/riyadh,2015-2025,yes,model-derived; not independent observations in the target city
+bucharest,dual_source,M,ERA5 AirT-UHI + residual correction model trained on German HOSTRADA-ERA5 residuals,atuhi_ood_1km_hourly/bucharest,lstuhi_1km_hourly/bucharest,2015-2025,yes,model-derived; not independent observations in the target city
+warsaw,dual_source,M,ERA5 AirT-UHI + residual correction model trained on German HOSTRADA-ERA5 residuals,atuhi_ood_1km_hourly/warsaw,lstuhi_1km_hourly/warsaw,2015-2025,yes,model-derived; not independent observations in the target city
+buenos_aires,dual_source,M,ERA5 AirT-UHI + residual correction model trained on German HOSTRADA-ERA5 residuals,atuhi_ood_1km_hourly/buenos_aires,lstuhi_1km_hourly/buenos_aires,2015-2025,yes,model-derived; not independent observations in the target city
+sao_paulo,dual_source,M,ERA5 AirT-UHI + residual correction model trained on German HOSTRADA-ERA5 residuals,atuhi_ood_1km_hourly/sao_paulo,lstuhi_1km_hourly/sao_paulo,2015-2025,yes,model-derived; not independent observations in the target city
+tehran,lst_only,,,,lstuhi_1km_hourly/tehran,2019-2025,yes,no AirT-UHI target
+khartoum,lst_only,,,,lstuhi_1km_hourly/khartoum,2019-2025,yes,no AirT-UHI target
+casablanca,lst_only,,,,lstuhi_1km_hourly/casablanca,2019-2025,yes,no AirT-UHI target
+istanbul,lst_only,,,,lstuhi_1km_hourly/istanbul,2019-2025,yes,no AirT-UHI target
+rome,station_format,,station AirT network (processed anomalies),station_uhi/rome_uhi,,two summers,no,supplementary station resource; used for station validation only
+temuco,station_format,,station AirT network (processed anomalies),station_uhi/uhi_temuco,,two years (67.94% missing),no,supplementary station resource; used for station validation only

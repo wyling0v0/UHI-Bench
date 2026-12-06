@@ -1,0 +1,14 @@
+feature_block,feature,H_top3_cities,M_top3_cities
+meteo,blh,8,8
+meteo,ssrd,2,6
+meteo,tcc,8,8
+meteo,u10,6,1
+meteo,v10,0,1
+static,BCR,5,7
+static,dem,1,5
+static,dist-water,0,3
+static,n-light,7,0
+static,ndvi,1,0
+static,road,7,8
+static,water,0,1
+static,wind-exp,3,0
